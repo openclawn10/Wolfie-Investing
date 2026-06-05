@@ -1,0 +1,28 @@
+# Credentials — NEVER commit these
+tools/.env
+*.env
+.env.*
+
+# Robinhood auth tokens
+.tokens/
+*.pickle
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+/tmp/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
